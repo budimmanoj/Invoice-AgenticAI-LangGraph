@@ -860,7 +860,7 @@ agent_config = {
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Amruth22/Invoice-AgenticAI-LangGraph.git
+git clone https://github.com/budimmanoj/Invoice-AgenticAI-LangGraph.git
 cd Invoice-AgenticAI-LangGraph
 
 # 2. Install dependencies
@@ -1196,15 +1196,14 @@ The system is **production-ready**, **well-architected**, and **highly scalable*
 
 ## Support and Resources
 
-- **GitHub Repository**: [Amruth22/Invoice-AgenticAI-LangGraph](https://github.com/Amruth22/Invoice-AgenticAI-LangGraph)
-- **Issues**: [GitHub Issues](https://github.com/Amruth22/Invoice-AgenticAI-LangGraph/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/Amruth22/Invoice-AgenticAI-LangGraph/discussions)
+- **GitHub Repository**: [budimmanoj/Invoice-AgenticAI-LangGraph](https://github.com/budimmanoj/Invoice-AgenticAI-LangGraph)
+- **Issues**: [GitHub Issues](https://github.com/budimmanoj/Invoice-AgenticAI-LangGraph/issues)
 - **Documentation**: See README.md for detailed setup and usage instructions
 
 ---
 
 **Built with LangGraph Multi-Agent Architecture** 🤖✨
 
-**Made with ❤️ by [Amruth22](https://github.com/Amruth22)**
+**Made with ❤️ by [manojB](https://github.com/budimmanoj)**
 
 *This comprehensive problem statement provides a clear roadmap for understanding, implementing, and extending the Invoice AgenticAI system for automated intelligent invoice processing.*

@@ -77,7 +77,7 @@ graph TD
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Amruth22/Invoice-AgenticAI-LangGraph.git
+git clone https://github.com/budimmanoj/Invoice-AgenticAI-LangGraph.git
 cd Invoice-AgenticAI-LangGraph
 ```
 
